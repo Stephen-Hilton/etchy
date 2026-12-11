@@ -120,3 +120,7 @@ mkfile -n 3g /tmp/scratch.img
 hdiutil attach -imagekey diskimage-class=CRawDiskImage -nomount /tmp/scratch.img
 ETCHY_ALLOW_DISK_IMAGES=1 npm run dev
 ```
+
+## License
+
+[MIT](LICENSE)
