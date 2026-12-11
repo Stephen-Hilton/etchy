@@ -1,0 +1,22 @@
+{
+  "name": "etchy",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "RUSTFLAGS=\"--remap-path-prefix=$HOME=~\" tauri build --bundles app && node scripts/package.mjs",
+    "web:dev": "vite",
+    "web:build": "vite build",
+    "test": "cd src-tauri && cargo test",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "vite": "^6"
+  }
+}
